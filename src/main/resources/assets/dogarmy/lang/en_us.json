@@ -1,0 +1,13 @@
+{
+  "key.categories.dogarmy": "Dog Army",
+  "key.dogarmy.sit": "Dogs: Sit",
+  "key.dogarmy.stand": "Dogs: Stand",
+  "key.dogarmy.attack": "Dogs: Attack Where I Look",
+  "key.dogarmy.recall": "Dogs: Recall",
+  "message.dogarmy.sit": "%s dogs sit.",
+  "message.dogarmy.stand": "%s dogs stand up.",
+  "message.dogarmy.attack": "%s dogs attack %s!",
+  "message.dogarmy.charge": "%s dogs charge forward!",
+  "message.dogarmy.recall": "%s dogs return to you.",
+  "message.dogarmy.none": "No tamed dogs nearby."
+}
